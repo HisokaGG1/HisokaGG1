@@ -2,7 +2,7 @@
 
 :computer: **programming apprentice**
 
-🇲🇽 **Im from Mexico**
+🌶️ **I'm from Mexico**
 
 ### contact channels
 **loganhazielhernandez52@gmail.com**
